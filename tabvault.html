@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TabVault Privacy Policy</title>
+  <style>
+    :root { --bg: #F8F7F4; --card: #FFFFFF; --ink: #181715; --muted: #57534E; --line: rgba(24,23,21,0.11); --accent: #1D4ED8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; line-height: 1.65; padding: 48px 20px; -webkit-font-smoothing: antialiased; }
+    .wrap { max-width: 700px; margin: 0 auto; }
+    .back { display: inline-block; font-size: 13px; color: var(--muted); text-decoration: none; margin-bottom: 18px; }
+    .back:hover { color: var(--ink); }
+    .kicker { font-size: 12px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+    h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.025em; margin-bottom: 6px; }
+    .meta { font-size: 13.5px; color: var(--muted); margin-bottom: 28px; }
+    article { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 28px; }
+    h2 { font-size: 17px; font-weight: 650; margin: 22px 0 8px; }
+    h2:first-child { margin-top: 0; }
+    p, li { font-size: 14.5px; color: #36332F; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; background: #EFEFE9; padding: 1px 5px; border-radius: 4px; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="./index.html">&larr; All Vault Extensions</a>
+    <div class="kicker">Privacy Policy</div>
+    <h1>TabVault — Tab Group &amp; Session Vault</h1>
+    <p class="meta">Effective Date: December 26, 2026 &middot; Add-on ID: <code>tabvault@nsfc.app</code> &middot; Contact: <a href="mailto:support@nsfc.app">support@nsfc.app</a></p>
+
+    <article>
+      <h2>1. Local-First, Zero-Network Architecture</h2>
+      <p>TabVault v1.0 runs <strong>100% locally</strong> on your device and makes <strong>zero external network requests</strong>:</p>
+      <ul>
+        <li>TabVault never collects, transmits, logs, sells, or shares your open tabs, URLs, page titles, Tab Groups, or browsing history with any remote server.</li>
+        <li>TabVault contains zero analytics SDKs, zero telemetry, zero ads, and zero third-party scripts.</li>
+        <li>All saved sessions, rolling auto-snapshots, and settings remain solely inside your browser's local extension storage (<code>storage.local</code>).</li>
+      </ul>
+
+      <h2>2. Client-Side Encrypted Backups</h2>
+      <p>Optional encrypted vault exports (<code>.tvault.json</code>) are encrypted and decrypted strictly on-device using your browser's Web Crypto API (<code>PBKDF2-SHA256</code>, 310,000 iterations + <code>AES-256-GCM</code>). Your passphrase and exported vault never leave your device.</p>
+
+      <h2>3. Optional Local Disk Backups</h2>
+      <p>The <code>downloads</code> permission is declared as an <strong>optional permission</strong> and is never requested on install. It is requested only if you explicitly enable <strong>Auto Disk Backup</strong> in Settings, solely to write local JSON backup files into <code>Downloads/TabVault-Backups/</code>.</p>
+
+      <h2>4. Data Deletion &amp; Contact</h2>
+      <p>Uninstalling TabVault immediately deletes all locally stored session snapshots from your browser profile. Local files previously saved to Downloads remain under your sole control. Contact: <a href="mailto:support@nsfc.app">support@nsfc.app</a>.</p>
+    </article>
+  </main>
+</body>
+</html>

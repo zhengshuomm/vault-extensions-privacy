@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HeaderVault Privacy Policy</title>
+  <style>
+    :root { --bg: #FAF9F6; --card: #FFFFFF; --ink: #181715; --muted: #57534E; --line: rgba(24,23,21,0.11); --accent: #0E6B4E; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; line-height: 1.65; padding: 48px 20px; -webkit-font-smoothing: antialiased; }
+    .wrap { max-width: 700px; margin: 0 auto; }
+    .back { display: inline-block; font-size: 13px; color: var(--muted); text-decoration: none; margin-bottom: 18px; }
+    .back:hover { color: var(--ink); }
+    .kicker { font-size: 12px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+    h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.025em; margin-bottom: 6px; }
+    .meta { font-size: 13.5px; color: var(--muted); margin-bottom: 28px; }
+    article { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 28px; }
+    h2 { font-size: 17px; font-weight: 650; margin: 22px 0 8px; }
+    h2:first-child { margin-top: 0; }
+    p, li { font-size: 14.5px; color: #36332F; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; background: #F2F0EB; padding: 1px 5px; border-radius: 4px; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="./index.html">&larr; All Vault Extensions</a>
+    <div class="kicker">Privacy Policy</div>
+    <h1>HeaderVault — Private MV3 Header Studio</h1>
+    <p class="meta">Effective Date: December 26, 2026 &middot; Add-on ID: <code>headervault@nsfc.app</code> &middot; Contact: <a href="mailto:support@nsfc.app">support@nsfc.app</a></p>
+
+    <article>
+      <h2>1. Zero Data Collection &amp; Zero Network Activity</h2>
+      <p>HeaderVault v1.0 executes <strong>100% locally</strong> inside your browser and makes <strong>zero external network requests</strong>:</p>
+      <ul>
+        <li>HeaderVault never collects, logs, transmits, sells, or shares visited URLs, HTTP request or response headers, cookies, authorization tokens, or browsing history.</li>
+        <li>HeaderVault contains zero analytics SDKs, zero tracking pixels, zero advertisements, and zero remote code loading.</li>
+        <li>All header profiles, CORS rules, redirects, and preferences are stored solely in your browser's local extension storage (<code>storage.local</code>).</li>
+      </ul>
+
+      <h2>2. Scoped Optional Host Permissions</h2>
+      <p>HeaderVault declares <code>optional_host_permissions</code> (<code>*://*/*</code>) rather than requesting blanket access to all sites on install. Host access is requested dynamically only for the specific domains you configure in active profiles when you click <strong>Grant access</strong>, and is used exclusively by the browser's native Manifest V3 <code>declarativeNetRequest</code> engine.</p>
+
+      <h2>3. Client-Side Encrypted Backups</h2>
+      <p>Optional encrypted profile vault exports (<code>.hvault.json</code>) use your browser's Web Crypto API (<code>PBKDF2-SHA256</code> with 310,000 iterations and <code>AES-256-GCM</code>) strictly on your device. Neither your passphrase nor your exported file ever leaves your machine.</p>
+
+      <h2>4. Data Deletion &amp; Contact</h2>
+      <p>Uninstalling HeaderVault immediately deletes all locally stored profiles from your browser profile. For privacy questions or security reports, email <a href="mailto:support@nsfc.app">support@nsfc.app</a>.</p>
+    </article>
+  </main>
+</body>
+</html>

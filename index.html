@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy &amp; Support — Vault Browser Extensions</title>
+  <style>
+    :root { --bg: #FAF9F6; --card: #FFFFFF; --ink: #181715; --muted: #57534E; --line: rgba(24,23,21,0.11); --accent: #0E6B4E; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; line-height: 1.6; padding: 48px 20px; -webkit-font-smoothing: antialiased; }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    .kicker { font-size: 12px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+    h1 { font-size: 32px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.15; margin-bottom: 12px; }
+    .lead { font-size: 16px; color: var(--muted); margin-bottom: 32px; }
+    .list { display: flex; flex-direction: column; gap: 12px; margin-bottom: 36px; }
+    .item { display: block; text-decoration: none; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; transition: border-color .15s; }
+    .item:hover { border-color: rgba(24,23,21,0.32); }
+    .item-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; }
+    .item-title { font-size: 17px; font-weight: 650; }
+    .item-tag { font-size: 12px; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .item-desc { font-size: 14px; color: var(--muted); }
+    .foot { border-top: 1px solid var(--line); padding-top: 20px; font-size: 13.5px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    .foot a { color: var(--ink); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="kicker">Local-First Browser Extensions</div>
+    <h1>Privacy Policies &amp; Support</h1>
+    <p class="lead">Every v1.0 release below executes 100% locally inside your browser with zero analytics, zero telemetry, and zero external network requests.</p>
+
+    <section class="list">
+      <a class="item" href="./headervault.html">
+        <div class="item-head">
+          <span class="item-title">HeaderVault — Private MV3 Header Studio</span>
+          <span class="item-tag">headervault@nsfc.app</span>
+        </div>
+        <p class="item-desc">Scoped host permissions, native MV3 declarativeNetRequest header &amp; redirect rules, and local AES-256-GCM backups.</p>
+      </a>
+
+      <a class="item" href="./tabvault.html">
+        <div class="item-head">
+          <span class="item-title">TabVault — Tab Group &amp; Session Vault</span>
+          <span class="item-tag">tabvault@nsfc.app</span>
+        </div>
+        <p class="item-desc">Crash-proof local session &amp; native Tab Group snapshots with Empty-Window Wipe Guard and AES-256-GCM exports.</p>
+      </a>
+
+      <a class="item" href="./mcpvault.html">
+        <div class="item-head">
+          <span class="item-title">MCPVault — Offline MCP Security Auditor</span>
+          <span class="item-tag">mcpvault@nsfc.app</span>
+        </div>
+        <p class="item-desc">Storage-only, zero-host-permission offline auditor for MCP tool poisoning, invisible Unicode, and SHA-256 rug-pull diffs.</p>
+      </a>
+    </section>
+
+    <footer class="foot">
+      <span>Support &amp; security disclosures: <a href="mailto:support@nsfc.app">support@nsfc.app</a></span>
+      <span>Last updated: December 26, 2026</span>
+    </footer>
+  </main>
+</body>
+</html>

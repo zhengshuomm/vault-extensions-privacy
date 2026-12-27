@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MCPVault Privacy Policy</title>
+  <style>
+    :root { --bg: #F6F5F1; --card: #FFFFFF; --ink: #181715; --muted: #57534E; --line: rgba(24,23,21,0.11); --accent: #1B4D5C; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; line-height: 1.65; padding: 48px 20px; -webkit-font-smoothing: antialiased; }
+    .wrap { max-width: 700px; margin: 0 auto; }
+    .back { display: inline-block; font-size: 13px; color: var(--muted); text-decoration: none; margin-bottom: 18px; }
+    .back:hover { color: var(--ink); }
+    .kicker { font-size: 12px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+    h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.025em; margin-bottom: 6px; }
+    .meta { font-size: 13.5px; color: var(--muted); margin-bottom: 28px; }
+    article { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 28px; }
+    h2 { font-size: 17px; font-weight: 650; margin: 22px 0 8px; }
+    h2:first-child { margin-top: 0; }
+    p, li { font-size: 14.5px; color: #36332F; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; background: #ECEBE5; padding: 1px 5px; border-radius: 4px; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="./index.html">&larr; All Vault Extensions</a>
+    <div class="kicker">Privacy Policy</div>
+    <h1>MCPVault — Offline MCP Security Auditor</h1>
+    <p class="meta">Effective Date: December 26, 2026 &middot; Add-on ID: <code>mcpvault@nsfc.app</code> &middot; Contact: <a href="mailto:support@nsfc.app">support@nsfc.app</a></p>
+
+    <article>
+      <h2>1. Zero Data Collection &amp; Zero Network Activity</h2>
+      <p>MCPVault v1.0 audits all <code>mcp.json</code>, <code>claude_desktop_config.json</code>, <code>.cursor/mcp.json</code>, and MCP <code>tools/list</code> payloads <strong>100% locally inside your browser</strong>:</p>
+      <ul>
+        <li>MCPVault makes <strong>zero external network requests</strong> and never transmits configs, tool schemas, API keys, or audit findings to any external server.</li>
+        <li>MCPVault requests only <code>storage</code> permission (zero host permissions) and cannot read webpages, open tabs, or browsing history.</li>
+        <li>MCPVault contains zero analytics, zero telemetry, and zero third-party scripts.</li>
+      </ul>
+
+      <h2>2. Client-Side Encrypted Baseline Vault</h2>
+      <p>Pinned MCP baselines are saved locally in <code>storage.local</code>. Optional encrypted baseline exports use native Web Crypto APIs (<code>PBKDF2-SHA256</code>, 310,000 iterations + <code>AES-256-GCM</code>) strictly on your device.</p>
+
+      <h2>3. Data Deletion &amp; Contact</h2>
+      <p>Uninstalling MCPVault immediately deletes all locally stored baselines from your browser profile. For privacy or security inquiries, contact <a href="mailto:support@nsfc.app">support@nsfc.app</a>.</p>
+    </article>
+  </main>
+</body>
+</html>
